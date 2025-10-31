@@ -25,3 +25,6 @@
 - Automate server provisioning using Terraform + Ansible
 - Containerize the web app with Docker
 - Deploy on Kubernetes
+
+I am following this for my devops journey- https://devopscube.com/devops-projects/#project-1-setup-a-static-website-using-nginx
+much thanks to Bibin Wilson
